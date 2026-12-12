@@ -70,7 +70,7 @@ plp-capstone-c-nancy-kibunga/
 
 Interactive Looker Studio dashboard:
 
-**[Insert your published dashboard link here]**
+**(https://datastudio.google.com/reporting/a1adb58c-4875-46c3-9963-2a0be7b1698e)**
 
 ## How to Run the Project
 
